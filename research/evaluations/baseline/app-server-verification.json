@@ -1,0 +1,26 @@
+[
+  {
+    "variant": "without-host-notes",
+    "path": "/v1/responses",
+    "base_loaded": true,
+    "complete_expected_base": true,
+    "rule_loaded": true,
+    "host_instructions": false
+  },
+  {
+    "variant": "with-host-notes",
+    "path": "/v1/responses",
+    "base_loaded": true,
+    "complete_expected_base": true,
+    "rule_loaded": false,
+    "host_instructions": true
+  },
+  {
+    "variant": "rule-in-base-with-host-notes",
+    "path": "/v1/responses",
+    "base_loaded": true,
+    "complete_expected_base": true,
+    "rule_loaded": true,
+    "host_instructions": true
+  }
+]

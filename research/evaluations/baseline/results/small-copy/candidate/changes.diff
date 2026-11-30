@@ -1,0 +1,11 @@
+diff --git a/labels.py b/labels.py
+index d12d54f..5d43834 100644
+--- a/labels.py
++++ b/labels.py
+@@ -1,5 +1,5 @@
+ BUTTON_LABELS = {
+-    "pickup": "Pickup",
++    "pickup": "Collect order",
+     "delivery": "Delivery",
+ }
+ 

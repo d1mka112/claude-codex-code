@@ -1,0 +1,5 @@
+--- /dev/null
++++ b/checkout/shipping.py
+@@ -0,0 +1,2 @@
++def qualifies_for_free_shipping(subtotal_cents: int) -> bool:
++    return subtotal_cents >= 5000

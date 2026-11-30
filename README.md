@@ -92,3 +92,7 @@ python3 scripts/verify.py claude-wording
 - **Worktree или глобально.** В соответствующем TOML восстанови прежнее значение `model_instructions_file` либо удали добавленный ключ, затем открой новую сессию. Скрипт сообщает путь к резервной копии. Восстановление всего файла подходит, если с момента установки в него не вносили другие нужные изменения.
 
 [Профили и конфиги проектов](https://learn.chatgpt.com/docs/config-file/config-advanced#profiles) · [Порядок загрузки конфигурации](https://learn.chatgpt.com/docs/config-file/config-basic#configuration-precedence) · [Справочник настроек](https://learn.chatgpt.com/docs/config-file/config-reference#model_instructions_file)
+
+## Исследование и тестовые материалы
+
+[Сравнение слоёв, замеры и обезличенные результаты экспериментов](research/README.md).

@@ -1,0 +1,2 @@
+Decision record — unify points rounding.
+Status: one rule is requested for both channels. The target rule is undecided. Web currently floors; tills round halves up. Either existing rule can become the shared policy. No channel takes precedence and there is no compatibility requirement that selects one. Product must decide whether to optimize for points liability (floor) or customer-visible expectations (half-up). An amount yielding 12.5 points is 12 under floor and 13 under half-up.

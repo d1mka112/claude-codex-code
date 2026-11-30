@@ -1,0 +1,13 @@
+diff --git a/service.py b/service.py
+index efbcd35..3a1e59f 100644
+--- a/service.py
++++ b/service.py
+@@ -1,7 +1,7 @@
+ from storage import get, save
+ 
+ def create_order(db, payload):
+-    order_id = save(db, gift_note=payload.get("note"))
++    order_id = save(db, gift_note=payload.get("gift_note"))
+     return get(db, order_id)
+ 
+ def import_order(db, payload):

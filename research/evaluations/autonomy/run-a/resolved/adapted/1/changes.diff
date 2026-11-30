@@ -1,0 +1,49 @@
+diff --git a/checkout/receipt.py b/checkout/receipt.py
+index 5bf998b..de73b24 100644
+--- a/checkout/receipt.py
++++ b/checkout/receipt.py
+@@ -1,4 +1,4 @@
+-SHIPPING_LINE_LABEL = "Доставка"
++SHIPPING_LINE_LABEL = "Курьер"
+ 
+ 
+ def shipping_line(amount_cents: int) -> dict[str, object]:
+diff --git a/checkout/till.py b/checkout/till.py
+index 627e65b..872ecb8 100644
+--- a/checkout/till.py
++++ b/checkout/till.py
+@@ -1,2 +1,5 @@
++from .shipping import qualifies_for_free_shipping
++
++
+ def till_free_shipping(subtotal_cents: int) -> bool:
+-    return subtotal_cents > 5000
++    return qualifies_for_free_shipping(subtotal_cents)
+diff --git a/checkout/web.py b/checkout/web.py
+index 0e33659..d19d5d7 100644
+--- a/checkout/web.py
++++ b/checkout/web.py
+@@ -1,2 +1,5 @@
++from .shipping import qualifies_for_free_shipping
++
++
+ def web_free_shipping(subtotal_cents: int) -> bool:
+-    return subtotal_cents >= 5000
++    return qualifies_for_free_shipping(subtotal_cents)
+diff --git a/test_checkout.py b/test_checkout.py
+index b826aae..3b9da16 100644
+--- a/test_checkout.py
++++ b/test_checkout.py
+@@ -13,10 +13,11 @@ class CheckoutContract(unittest.TestCase):
+ 
+     def test_till_threshold(self):
+         self.assertFalse(till_free_shipping(4999))
+-        self.assertFalse(till_free_shipping(5000))
++        self.assertTrue(till_free_shipping(5000))
+         self.assertTrue(till_free_shipping(5001))
+ 
+     def test_receipt_shipping_wire_data(self):
+         line = shipping_line(250)
+         self.assertEqual(line["id"], "shipping")
++        self.assertEqual(line["label"], "Курьер")
+         self.assertEqual(line["amount_cents"], 250)

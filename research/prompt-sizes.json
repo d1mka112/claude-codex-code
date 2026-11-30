@@ -1,0 +1,74 @@
+[
+  {
+    "label": "Sol 6.2: каталог, подтверждён в CLI 0.172.0",
+    "lines": 201,
+    "bytes": 27769,
+    "tokens": 5410,
+    "sha256": "57777f4f3337b807645363ba3e551aaf65177cf30deab8b176ef090f8df00449",
+    "sha256_trimmed": "fe5b2de478b7122e403f936d5994a8bb08e104281c9604ac5cd3391f4886cea5"
+  },
+  {
+    "label": "Sol 6.2: встроенный каталог релиза 0.172.0",
+    "lines": 193,
+    "bytes": 25959,
+    "tokens": 5059,
+    "sha256": "aa47d2dee261594c4944241b646088730d74d87afa4da8d2da0554540a5e7623",
+    "sha256_trimmed": "6c8bdad0f92784f908323ae3bcf7cb12c2fcd15fd7fbb36bc67d608da826165e"
+  },
+  {
+    "label": "Sol 6.1: штатная база",
+    "lines": 169,
+    "bytes": 21534,
+    "tokens": 4143,
+    "sha256": "d12e6dbdfd4a4ddb26a1f6048b69a32b8b32f74e4add9791d1dff7f4cac0b032",
+    "sha256_trimmed": "3c43dfaabb60f17def6b94fb672f4600b08b4f35ca4e27912595947329fe9da2"
+  },
+  {
+    "label": "Наша активная адаптация",
+    "lines": 219,
+    "bytes": 30264,
+    "tokens": 6142,
+    "sha256": "66cb546398d5eccb212a126e93dae50335c802e9640998fa5be1ff1415f6769d",
+    "sha256_trimmed": "0d955ee6fc9750daa0672f8e06e3917b4b78d7301455536b8df347b0875b902a"
+  },
+  {
+    "label": "Инженерный вариант, не активен",
+    "lines": 31,
+    "bytes": 6900,
+    "tokens": 1207,
+    "sha256": "9b1d4cba31d72a0e8c55e5fc1fe5341e57c4ccf31400507bb29c416fdf93e37f",
+    "sha256_trimmed": "48eac3b01b003f1299ef9f1877e8008627aa83cec42bac759560eccec61e0a5b"
+  },
+  {
+    "label": "Исходный Opus 5.5, полный --print",
+    "lines": 219,
+    "bytes": 28532,
+    "tokens": 5924,
+    "sha256": "444a381dbae5a23d4146e00e2fbe5db350b11d0a17d94444361910542f739139",
+    "sha256_trimmed": "c9267f2d2af4bc197b2e9ce29fbf2fa00fb4d00586a8342b698ea7997c7cdada"
+  },
+  {
+    "label": "Штатный Plan Codex из исходников 0.172.0",
+    "lines": 128,
+    "bytes": 9184,
+    "tokens": 1881,
+    "sha256": "d6d46c2d460a9d91ada2167605a8dfc56efde6b2ab61e101444c736c6fd6960a",
+    "sha256_trimmed": "046ce3f5ecf2578f0b1f189b9499c9a094fff231c51169ef9824549532cf1a61"
+  },
+  {
+    "label": "Адаптированный Plan skill, вместе с метаданными",
+    "lines": 19,
+    "bytes": 2286,
+    "tokens": 420,
+    "sha256": "aa2c776acb1e85c9d077d1f21c3c3b7ed4913ef4864a02b2aee7acd8ce4e1300",
+    "sha256_trimmed": "6d6c16219eba119c82977a4e506381f1dc52244f82a7536d6a68568c90dd9459"
+  },
+  {
+    "label": "Адаптированный Explore, весь TOML",
+    "lines": 22,
+    "bytes": 1964,
+    "tokens": 385,
+    "sha256": "5c311c6f937f172736bf6eac99133615407c56d0696aaf4cf4004b575838c4b4",
+    "sha256_trimmed": "0d60cf93a05a850a03af653bb6cf62bd291db4b043ed71c816ba3d2fe2cbcde3"
+  }
+]
