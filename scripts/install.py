@@ -90,6 +90,7 @@ def update_config(path: Path, values: dict[str, str]) -> Path | None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--version", action="version", version=(ROOT / "VERSION").read_text().strip())
     parser.add_argument("scope", choices=("profile", "project", "global"))
     parser.add_argument("variant", choices=PROFILES)
     parser.add_argument("--worktree", type=Path, help="Git worktree root for project scope")
